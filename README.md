@@ -177,3 +177,7 @@ What changed in v2.1: the Modes / Compact rules / Never-compress / Anti-patterns
 ### 7. License
 
 Open source and free to use. You may freely share and modify it; please keep the original author's information.
+
+---
+
+> 更多原创软件与教程：[9号造物（maker9.cn）](https://maker9.cn/) · [留言联系](https://maker9.cn/contact)
